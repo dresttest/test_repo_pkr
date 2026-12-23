@@ -1,4 +1,4 @@
-[![Buy & Download](https://shields.io/badge/BUY-Solution-green)](https://www.switro.com/p/f4b8e77f-dc6e-436b-916c-a28fc5388b0a)
+[![Buy & Download](https://shields.io/badge/BUY-Solutions-green)](https://www.switro.com/p/f4b8e77f-dc6e-436b-916c-a28fc5388b0a)
 
 # [Pack / Project Name]
 
